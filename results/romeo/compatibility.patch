@@ -1,0 +1,87 @@
+diff --git a/eval.py b/eval.py
+index d90772c..1fb9490 100644
+--- a/eval.py
++++ b/eval.py
+@@ -3,14 +3,12 @@ import torch
+ import datasets
+ import transformers
+ import argparse
+-import lm_eval
+ 
+ from tqdm import tqdm, trange
+ from transformers.modeling_outputs import CausalLMOutputWithPast
+ from capture import inject_capture_layer, dump_captured_layer_input, dump_model_weights
+ from qlinear import RQLinear, MixedRQLinear
+ from smooth_q import smooth_quantize
+-from lm_eval.models.huggingface import HFLM
+ from utils import print_peak_memory
+ from rotate import Rotation
+ 
+@@ -107,6 +105,8 @@ def get_model(args, tokenizer):
+     return model
+ 
+ def eval_zero_shot(model, tokenizer, dataset_name, batch_size):
++    import lm_eval
++    from lm_eval.models.huggingface import HFLM
+     os.environ["TOKENIZERS_PARALLELISM"] = "false"
+     
+     hflm = HFLM(pretrained=model, tokenizer=tokenizer, batch_size=batch_size)
+diff --git a/hadamard_utils.py b/hadamard_utils.py
+index d835cad..c000961 100644
+--- a/hadamard_utils.py
++++ b/hadamard_utils.py
+@@ -3,7 +3,8 @@
+ import os
+ import torch, math
+ import fast_hadamard_transform
+-import faster_hadamard_transform
++if os.getenv("NO_USE_FASTER_HADAMARD_TRANSFORM") is None:
++    import faster_hadamard_transform
+ # Adapted from https://github.com/Cornell-RelaxML/quip-sharp/blob/main/lib/utils/matmul_had.py
+ 
+ def get_hadK(n, transpose=False):
+diff --git a/qfactory/jit/compiler.py b/qfactory/jit/compiler.py
+index 86ddc08..39b3aac 100644
+--- a/qfactory/jit/compiler.py
++++ b/qfactory/jit/compiler.py
+@@ -208,7 +208,7 @@ class JITCompiler:
+             return (runtime, config)
+         
+         all_kernels = []
+-        with ThreadPoolExecutor(max_workers=64) as executor:
++        with ThreadPoolExecutor(max_workers=int(os.getenv("QFACTORY_COMPILE_WORKERS", "4"))) as executor:
+             futures = [executor.submit(run, config) for config in space]
+             for future in as_completed(futures):
+                 all_kernels.append(future.result())
+diff --git a/qlinear.py b/qlinear.py
+index 9729135..1e7f5af 100644
+--- a/qlinear.py
++++ b/qlinear.py
+@@ -5,7 +5,6 @@ from qmatmul import matmul_w4a4, matmul_w8a8
+ from quant import pertoken_quantize, pertoken_quantize_search, pertoken_threshold, get_complementary, perchannel_threshold
+ from rotate import Rotation
+ 
+-@torch._dynamo.disable
+ class RLinear(torch.nn.Module):
+     def __init__(self, args, linear, name, layer_id, norm_scale):
+         super().__init__()
+@@ -129,7 +128,6 @@ class RQLinear(RLinear):
+             raise RuntimeError("Inf detected in output of linear layer")
+         return out
+ 
+-@torch._dynamo.disable
+ class MixedRQLinear(RLinear):
+ 
+     low_precision_counter = 0
+diff --git a/third_party/cutlass b/third_party/cutlass
+--- a/third_party/cutlass
++++ b/third_party/cutlass
+@@ -1 +1 @@
+-Subproject commit bd96096d58e4886e204cd1d71a385ca73e7719b8
++Subproject commit bd96096d58e4886e204cd1d71a385ca73e7719b8-dirty
+diff --git a/third_party/fast-hadamard-transform b/third_party/fast-hadamard-transform
+--- a/third_party/fast-hadamard-transform
++++ b/third_party/fast-hadamard-transform
+@@ -1 +1 @@
+-Subproject commit f134af63deb2df17e1171a9ec1ea4a7d8604d5ca
++Subproject commit f134af63deb2df17e1171a9ec1ea4a7d8604d5ca-dirty

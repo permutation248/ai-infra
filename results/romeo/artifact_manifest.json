@@ -1,0 +1,111 @@
+{
+  "scripts": {
+    "patch_romeo.py": "77af5250963f2844e99384ef9119df2a7675f92a7a7ee3268da090f17d07fbb1",
+    "smoke_romeo.py": "66accba879b02961d2dc50f3861223bd29e2e03e1ea354fa7af892b7404001e4",
+    "run_romeo.sh": "f3dda054f98b709877ae37c6a1e3d3946945a0e3b33cf80ad29bf456c90f385b",
+    "setup_romeo.sh": "e7c3ccb3434a07507b8aa47442774fe4da92a737e6e024934f876cf71aa0cfa4",
+    "finalize_romeo.py": "a04c98355e8814c17e3e5256430a847830819b74a9b651dd68d31db954125797"
+  },
+  "kernels": [
+    {
+      "path": "/root/autodl-tmp/ai-infra/cache/romeo/qfactory/runtimes/kernel.gemm_mixed_a4w4_nt_perchannel.80bce1a5b859/kernel.so",
+      "bytes": 1061608,
+      "sha256": "b3147ab982727a02745d044a813dd621db1411fb6cc651ded48ae438cc0bd610"
+    },
+    {
+      "path": "/root/autodl-tmp/ai-infra/cache/romeo/qfactory/runtimes/kernel.gemm_mixed_a8w8_nt_perchannel.927ca1ffebb2/kernel.so",
+      "bytes": 1086144,
+      "sha256": "7dec21755a01ed86ab7941f36b5b2875be37044e8d895495f2ba486bc5ad43d6"
+    },
+    {
+      "path": "/root/autodl-tmp/ai-infra/cache/romeo/qfactory/runtimes/kernel.gemm_mixed_a4w8_nt_perchannel.fbd5a44a4410/kernel.so",
+      "bytes": 1151856,
+      "sha256": "d64233bdd42783c738ccdcfa0f0d9106b6f48cb741c7f4975559863a231755d9"
+    },
+    {
+      "path": "/root/autodl-tmp/ai-infra/cache/romeo/qfactory/runtimes/kernel.gemm_mixed_a8w4_nt_perchannel.d0cc3413bbd8/kernel.so",
+      "bytes": 1155944,
+      "sha256": "8dd4e1d628c6f71adfe6b64bd060595ab06927ad64dfb30f7bb5bd9165b3d001"
+    },
+    {
+      "path": "/root/autodl-tmp/ai-infra/cache/romeo/qfactory/runtimes/kernel.gemm_mixed_a4w4_nt_perchannel.fd62b40ebbfb/kernel.so",
+      "bytes": 1061608,
+      "sha256": "ea63df903f20210a6cfc728fae7fe80c2944572bd922bb8fb9d81d48b5ac4006"
+    },
+    {
+      "path": "/root/autodl-tmp/ai-infra/cache/romeo/qfactory/runtimes/kernel.gemm_mixed_a8w8_nt_perchannel.bfbb010b2596/kernel.so",
+      "bytes": 1086144,
+      "sha256": "140d1bb265ff4ba5bb68a78a15704a393910719248452ca7d75205cd830d3c6c"
+    },
+    {
+      "path": "/root/autodl-tmp/ai-infra/cache/romeo/qfactory/runtimes/kernel.gemm_mixed_a4w8_nt_perchannel.7c31c65907bf/kernel.so",
+      "bytes": 1151856,
+      "sha256": "24c7f39d91ca557ab630de15f5063aa4639f309953af39b2e074fce241fc99a1"
+    },
+    {
+      "path": "/root/autodl-tmp/ai-infra/cache/romeo/qfactory/runtimes/kernel.gemm_mixed_a8w4_nt_perchannel.fc2163db8bb2/kernel.so",
+      "bytes": 1155944,
+      "sha256": "36eaa45a6c4cbbb54a0b9f3a50204a9cc90f051d0e641f140c157c8cf4b74dcc"
+    },
+    {
+      "path": "/root/autodl-tmp/ai-infra/cache/romeo/qfactory/runtimes/kernel.gemm_mixed_a4w4_nt_perchannel.8e0d3f751c09/kernel.so",
+      "bytes": 1082088,
+      "sha256": "a58904fb8f1de6574791cd06cc20b32757fd12f4eb0c811e71753a79fdfe176c"
+    },
+    {
+      "path": "/root/autodl-tmp/ai-infra/cache/romeo/qfactory/runtimes/kernel.gemm_mixed_a8w8_nt_perchannel.ee5b4804ad5c/kernel.so",
+      "bytes": 1114816,
+      "sha256": "db719e55b149b2a3a83bc0d1a9223734f20964e5f9d4142cce8c121b0f7a10b9"
+    },
+    {
+      "path": "/root/autodl-tmp/ai-infra/cache/romeo/qfactory/runtimes/kernel.gemm_mixed_a4w8_nt_perchannel.09e863c9f5f9/kernel.so",
+      "bytes": 1151856,
+      "sha256": "1232ef4d9c80f6a478092d082d1adc264a8f63ab439022061f7c3c36e7862ad9"
+    },
+    {
+      "path": "/root/autodl-tmp/ai-infra/cache/romeo/qfactory/runtimes/kernel.gemm_mixed_a8w4_nt_perchannel.6bc07dec3a85/kernel.so",
+      "bytes": 1155944,
+      "sha256": "c78970049d0d31a71645bb75dad777f5d91e47c666fa1a330ff98093c0b965c5"
+    },
+    {
+      "path": "/root/autodl-tmp/ai-infra/cache/romeo/qfactory/runtimes/kernel.gemm_mixed_a4w4_nt_perchannel.aa95e9701555/kernel.so",
+      "bytes": 1061608,
+      "sha256": "b2fc6e506aa0f2b1935a2eef528dad06328fc71965cef838fffd4ca793128707"
+    },
+    {
+      "path": "/root/autodl-tmp/ai-infra/cache/romeo/qfactory/runtimes/kernel.gemm_mixed_a8w8_nt_perchannel.59646a3c17a0/kernel.so",
+      "bytes": 1086144,
+      "sha256": "acc71af6d6d6094be4de2a9e9e84d49a4406103c9e00ebaaf151ef61eebca926"
+    },
+    {
+      "path": "/root/autodl-tmp/ai-infra/cache/romeo/qfactory/runtimes/kernel.gemm_mixed_a4w8_nt_perchannel.c101748f5a82/kernel.so",
+      "bytes": 1151856,
+      "sha256": "dbc8cb7ca256ed55549bdcc93dbac2cfecd343ba134977ed67599b2592c98d67"
+    },
+    {
+      "path": "/root/autodl-tmp/ai-infra/cache/romeo/qfactory/runtimes/kernel.gemm_mixed_a8w4_nt_perchannel.0ce325950e2d/kernel.so",
+      "bytes": 1155944,
+      "sha256": "8c46cb76f9a5b385fe824bb9edcd16830608d9792777cee6ac88c24f72a7932d"
+    },
+    {
+      "path": "/root/autodl-tmp/ai-infra/cache/romeo/qfactory/runtimes/kernel.gemm_mixed_a4w4_nt_perchannel.b84786bc1dde/kernel.so",
+      "bytes": 1098472,
+      "sha256": "26ac1e2e2af42a7e042998cc702bfe4226ca182abaf9cc0cae93d9994db69d0b"
+    },
+    {
+      "path": "/root/autodl-tmp/ai-infra/cache/romeo/qfactory/runtimes/kernel.gemm_mixed_a8w8_nt_perchannel.3b597a7e9ed6/kernel.so",
+      "bytes": 1073856,
+      "sha256": "f9a696a0cf18b31498f26b4c68d98f71bf4cb0841391a4e9f1fa21c6c3f5a222"
+    },
+    {
+      "path": "/root/autodl-tmp/ai-infra/cache/romeo/qfactory/runtimes/kernel.gemm_mixed_a4w8_nt_perchannel.81657783e6f7/kernel.so",
+      "bytes": 1151856,
+      "sha256": "872c9c9077b47c1b56b2e8cb7be4826c2aa7fae1ad092419b4c8b94db3d146ce"
+    },
+    {
+      "path": "/root/autodl-tmp/ai-infra/cache/romeo/qfactory/runtimes/kernel.gemm_mixed_a8w4_nt_perchannel.ac9e96dd05c2/kernel.so",
+      "bytes": 1155944,
+      "sha256": "b2380abea4b1421ac86356ba35e397e87d9efda85847e80261247a06a8596c18"
+    }
+  ]
+}

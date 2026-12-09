@@ -1,0 +1,18 @@
+{
+  "package": "nvidia-nccl-cu12",
+  "version": "2.26.2",
+  "origin": "Copy of official NVIDIA wheel already installed in sibling PAT environment; own independent copy used at runtime",
+  "copied_from": "/root/autodl-tmp/ai-infra/envs/pat/lib/python3.12/site-packages/nvidia/nccl",
+  "used_directory": "/root/autodl-tmp/ai-infra/envs/adaserve-native-deps/nvidia/nccl",
+  "files": {
+    "include/nccl.h": {
+      "bytes": 20478,
+      "sha256": "f0ba68d4a1c7992454f4ef5dbc2f6fe8401da0b6a87e92b1e00f329d70aa1da6"
+    },
+    "lib/libnccl.so.2": {
+      "bytes": 273386472,
+      "sha256": "e4a7aee9c3eecf53fac780441d2f03b578ab8db8874b71f8e391bcec7adb2899"
+    }
+  },
+  "runtime": "TP=1; NCCL compiled because the fixed AdaServe source unconditionally depends on communication_buffer and custom allreduce interfaces, not because multiple GPUs are required."
+}

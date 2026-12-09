@@ -1,0 +1,29 @@
+{
+  "captured_at": "2026-12-08T06:21:30.259726+00:00",
+  "repositories": [
+    {
+      "repository": "PAT",
+      "origin": "https://github.com/flashserve/PAT.git",
+      "commit": "8cb067f0a31dabe800958f657093f17ac5d7366d",
+      "submodules": ""
+    },
+    {
+      "repository": "RoMeo",
+      "origin": "https://github.com/thu-pacman/RoMeo.git",
+      "commit": "5841be919a87fbe125a7dbc03cdffebc1e8b8964",
+      "submodules": "-5008669b08c1f11f9b64d52d16fddd47ca754c5a third_party/QuaRot\n-2391954b19988bd76cf3c2ea84c1ce74b68d568b third_party/applied-ai\n bd96096d58e4886e204cd1d71a385ca73e7719b8 third_party/cutlass (heads/main)\n f134af63deb2df17e1171a9ec1ea4a7d8604d5ca third_party/fast-hadamard-transform (heads/main)"
+    },
+    {
+      "repository": "AdaServe-Artifact-Evaluation",
+      "origin": "https://github.com/zikun-li/AdaServe-Artifact-Evaluation.git",
+      "commit": "dbae1c30319f70c73b0f512ba2e5710003382786",
+      "submodules": "7f07ba2bf98c505c86dd4c1bacb6384454fa37a5 adaserve (7f07ba2)"
+    },
+    {
+      "repository": "AdaServe-Artifact-Evaluation/adaserve",
+      "origin": "https://github.com/flexflow/flexflow-serve.git",
+      "commit": "7f07ba2bf98c505c86dd4c1bacb6384454fa37a5",
+      "submodules": "be6bf5bb26f1f1b3edf094d903544600c574ee09 deps/flashinfer (be6bf5b)\n-2fe3bd994b3189899d93f1d5a881e725e046fdc2 deps/googletest\n 4f8fba14066156b73f1189a2b8bd568bde5284c5 deps/json (4f8fba1)\n 0d32b35542bc0e9aba5950e485b8fc3413ae664b deps/legion (0d32b35)\n-2ea4ee94bfb04c886c79ccae60ac9961000fdee2 deps/nccl\n c28fcf74d207fc667c4ed3dbae4c251ea551c8c1 deps/optional (c28fcf7)\n-8de7772cc72daca8e947b79b83fea46214931604 deps/pybind11\n b79f15d2f229849bc02425b2e4ffd7bd3db89d4c deps/raft (b79f15d)\n 4f42c9fa74946d70af86671a3804b6f2433e5dac deps/tokenizers-cpp (4f42c9f)\n 23cb94f027d4ef33bf48133acc2695c7e5c6f1e7 deps/variant (heads/master)"
+    }
+  ]
+}

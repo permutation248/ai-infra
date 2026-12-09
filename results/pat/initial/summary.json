@@ -1,0 +1,43 @@
+{
+  "model": "/root/autodl-tmp/ai-infra/models/Qwen3-0.6B",
+  "backend": "PREFIX_ATTN",
+  "engine": "V0",
+  "gpu_lock_acquired_at": "2026-12-08T06:34:27.665877+00:00",
+  "total_process_seconds": 52.05981492996216,
+  "torch": "2.7.0+cu126",
+  "cuda_runtime": "12.6",
+  "vllm": "0.9.0",
+  "python": "3.12.3",
+  "gpu": "NVIDIA A800 80GB PCIe",
+  "dtype": "float16",
+  "common_prefix_tokens": 315,
+  "samples": 3,
+  "load_and_initialize_seconds": 16.276749849319458,
+  "elapsed_seconds": 29.862098217010498,
+  "evidence": {
+    "kernel_calls": 1148,
+    "max_kernel_batch": 2,
+    "max_shared_prefix_blocks": 9,
+    "shared_decode_example": {
+      "batch_size": 2,
+      "seq_lens": [
+        333,
+        333
+      ],
+      "shared_prefix_block_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "block_size": 32
+    }
+  },
+  "max_memory_allocated_bytes": 21185740288,
+  "passed": true
+}

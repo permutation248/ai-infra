@@ -1,0 +1,21 @@
+# Machine-local environments and generated artifacts
+/cache/
+/envs/
+/models/
+/status/
+/tmp/
+/toolchains/
+/wheels/
+/gpu.lock
+/repos/adaserve-third-party/
+/data/wikitext2-test.txt
+**/original-vllm-files/
+__pycache__/
+*.py[cod]
+*.whl
+*.tar.gz
+*.tar.xz
+*.pt
+*.so
+.DS_Store
+.env

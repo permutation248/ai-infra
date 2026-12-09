@@ -1,0 +1,10 @@
+{
+  "started_utc": "2026-12-08T06:46:30.681547+00:00",
+  "finished_utc": "2026-12-08T06:46:48.580952+00:00",
+  "wall_seconds": 17.899430140852928,
+  "user_cpu_seconds": 22.250404,
+  "system_cpu_seconds": 11.687063,
+  "max_rss_kib": 10062400,
+  "exit_code": 0,
+  "scope": "Native child process, including model loading; GPU lock queue time excluded; no GPU-memory measurement."
+}

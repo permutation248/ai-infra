@@ -1,0 +1,9 @@
+2026-12-08T14:25:59+08:00
+INFO 12-08 14:33:47 [__init__.py:243] Automatically detected platform cuda.
+[DEBUG] (pytest) (tree): 1,3_256,32
+[DEBUG] Max diff (PAT - FlashAttention): 1.52587890625e-05
+[DEBUG] Mean diff (PAT - FlashAttention): 0.0
+[INFO] kernel latency: PAT=0.083ms  |  FlashAttention=0.140ms
+[INFO] successfully pass the test!
+PAT_CORRECTNESS_COMPARISON_PASSED
+2026-12-08T14:34:19+08:00

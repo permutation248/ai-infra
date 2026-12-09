@@ -1,0 +1,42 @@
+{
+  "repos/AdaServe-Artifact-Evaluation/adaserve/build/inference/spec_infer/spec_infer": {
+    "bytes": 704992,
+    "sha256": "0ee7a4dad693ce93155a79df11ea634b7fb71ce332bcf82a8c42bb206005d620"
+  },
+  "repos/AdaServe-Artifact-Evaluation/adaserve/build/libflexflow.so": {
+    "bytes": 48970560,
+    "sha256": "4cffd0ea5762b744493c663632c7c5e51a900af251eeda34c946f2cbb5549d38"
+  },
+  "results/adaserve/compatibility-observability.patch": {
+    "bytes": 7580,
+    "sha256": "3c06535474425000583e1f6ef96d68bc6e1f82f09d57818dcb0196b64e5f87d5"
+  },
+  "results/adaserve/three_requests.json": {
+    "bytes": 1503,
+    "sha256": "9ddfeaea10d0b704447b3204c6f64897680a6eb986b864fe4c88dd1ea3902cac"
+  },
+  "results/adaserve/calibrated_latency.json": {
+    "bytes": 1185,
+    "sha256": "e7dc691200acb017312f816ff4d0cb2018ad96220ad12765f6a4ee49b3cf80a4"
+  },
+  "results/adaserve/final/requests.json": {
+    "bytes": 12322,
+    "sha256": "5368f99013ab7070a89c69965cb49743c8616ef64cd1840a23e628d2dfab60a5"
+  },
+  "results/adaserve/final/events.json": {
+    "bytes": 108716,
+    "sha256": "09bed1a9b0026e3d0b8008a7399e18778cf06d0501ea091af84e1ac91127f52b"
+  },
+  "results/adaserve/summary.json": {
+    "bytes": 27326,
+    "sha256": "97c3553441e4d9c106bceb59a4857a5df515f59656e5c02b741221808072da4f"
+  },
+  "logs/adaserve/final.log": {
+    "bytes": 1359281,
+    "sha256": "bd761311632e0663735039f81166d9782a9a97187bff55d116c56a93ca85bb53"
+  },
+  "results/adaserve/Cargo.lock": {
+    "bytes": 17409,
+    "sha256": "2b97edeef02714c9e1c1c11614be8a603397dbb5d24f1e23d51bb08e3af7926c"
+  }
+}

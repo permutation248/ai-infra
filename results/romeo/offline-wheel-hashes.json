@@ -1,0 +1,10 @@
+{
+  "pyarrow-19.0.1-cp312-cp312-manylinux_2_28_x86_64.whl": {
+    "bytes": 42087026,
+    "sha256": "b4c4156a625f1e35d6c0b2132635a237708944eb41df5fbe7d50f20d20c17832"
+  },
+  "triton-2.3.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": {
+    "bytes": 168091361,
+    "sha256": "218d742e67480d9581bafb73ed598416cc8a56f6316152e5562ee65e33de01c0"
+  }
+}

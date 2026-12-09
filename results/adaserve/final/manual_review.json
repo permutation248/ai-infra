@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "reviewed_utc": "2026-12-08T06:47:24.584367+00:00",
+  "requests_sha256": "5368f99013ab7070a89c69965cb49743c8616ef64cd1840a23e628d2dfab60a5",
+  "criterion": "All three generated outputs are readable, in the requested language, and topically related to their inputs; this is a model-loading/pipeline sanity check, not a model-quality or factual-accuracy benchmark.",
+  "requests": [
+    {
+      "guid": 1000000,
+      "readable": true,
+      "related": true,
+      "note": "Complete answer about avoiding repeated KV computation and memory cost. It uses four sentences instead of the requested three."
+    },
+    {
+      "guid": 1000001,
+      "readable": true,
+      "related": true,
+      "note": "Complete Python clamp implementation and examples; max(low, min(x, high)) is the intended operation."
+    },
+    {
+      "guid": 1000002,
+      "readable": true,
+      "related": true,
+      "note": "Readable answer discusses draft, selection, verification, and acceptance, but the small model describes verification imprecisely and gives four points rather than three. It reaches the 256-token limit and ends mid-sentence. No claim is made that this generated explanation is technically correct."
+    }
+  ]
+}

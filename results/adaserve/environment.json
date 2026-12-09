@@ -1,0 +1,22 @@
+{
+  "recorded_utc": "2026-12-08T06:23:18.751206+00:00",
+  "python": "3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43) [GCC 11.2.0]",
+  "torch": "2.3.0+cu121",
+  "packages": {
+    "cmake": "3.27.7",
+    "ninja": "1.13.2",
+    "numpy": "1.26.4",
+    "tokenizers": "0.23.3",
+    "safetensors": "0.8.0",
+    "huggingface_hub": "2.6.0"
+  },
+  "rustc": "rustc 1.82.0 (f6e511eec 2024-10-15)",
+  "cargo": "cargo 1.82.0 (8f40fc59f 2024-08-21)",
+  "gcc": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+  "nvcc": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2023 NVIDIA Corporation\nBuilt on Mon_Apr__3_17:16:06_PDT_2023\nCuda compilation tools, release 12.1, V12.1.105\nBuild cuda_12.1.r12.1/compiler.32688072_0",
+  "gpu": "NVIDIA A800 80GB PCIe, 81920 MiB, 550.54.14",
+  "artifact_commit": "dbae1c30319f70c73b0f512ba2e5710003382786",
+  "adaserve_commit": "7f07ba2bf98c505c86dd4c1bacb6384454fa37a5",
+  "nccl": "2.26.2",
+  "nccl_manifest": "nccl-manifest.json"
+}

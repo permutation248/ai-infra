@@ -1,0 +1,57 @@
+{
+  "latency_ms": {
+    "0": 0.0,
+    "128": 9.815,
+    "256": 222.526
+  },
+  "baseline_ms": 9.815,
+  "draft_ms": 21.987,
+  "source_log": "/root/autodl-tmp/ai-infra/logs/adaserve/calibration.log",
+  "provenance": {
+    "0": {
+      "kind": "empty_batch"
+    },
+    "128": {
+      "kind": "measured_median",
+      "samples": 28,
+      "observed_ms": [
+        94.4,
+        46.626,
+        46.606,
+        48.666000000000004,
+        49.737,
+        50.106,
+        52.537,
+        9.515,
+        9.815,
+        9.633000000000001,
+        9.484,
+        9.799,
+        9.316,
+        15.632,
+        9.698,
+        9.476,
+        9.685,
+        9.815,
+        17.375,
+        9.755,
+        9.309000000000001,
+        9.586,
+        9.306000000000001,
+        12.219,
+        15.18,
+        9.934000000000001,
+        38.231,
+        9.568
+      ]
+    },
+    "256": {
+      "kind": "measured_median",
+      "samples": 1,
+      "observed_ms": [
+        222.526
+      ]
+    }
+  },
+  "scope": "Three-request native pipeline calibration. Reference SLO latency is measured target verification latency, not an independently benchmarked autoregressive baseline; no paper performance claim."
+}

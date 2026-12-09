@@ -1,0 +1,4 @@
+-5008669b08c1f11f9b64d52d16fddd47ca754c5a third_party/QuaRot
+-2391954b19988bd76cf3c2ea84c1ce74b68d568b third_party/applied-ai
+ bd96096d58e4886e204cd1d71a385ca73e7719b8 third_party/cutlass (heads/main)
+ f134af63deb2df17e1171a9ec1ea4a7d8604d5ca third_party/fast-hadamard-transform (heads/main)

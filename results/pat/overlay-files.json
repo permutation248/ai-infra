@@ -1,0 +1,37 @@
+[
+  {
+    "path": "attention/backends/prefix_attn.py",
+    "original_exists": false,
+    "upstream_plugin_sha256": "65ee0be30bebf70a868ef67e143078ccebae5aec32a5430e4cb621a9fd344c47"
+  },
+  {
+    "path": "attention/backends/relay_attn.py",
+    "original_exists": false,
+    "upstream_plugin_sha256": "14364f3d27a9edcab6eb8775521ae964bd46bdca47c28515d37fcc4446430695"
+  },
+  {
+    "path": "attention/ops/RelayAttention.py",
+    "original_exists": false,
+    "upstream_plugin_sha256": "eba0331384dcddbfeacd58f01dfdbff753fbdfb31207fe7a1aee09a45a4d61fe"
+  },
+  {
+    "path": "entrypoints/logger.py",
+    "original_exists": true,
+    "upstream_plugin_sha256": "6fcd34ff22c7402618a881d227115c5aa38b7c40c1812c608a24c43a3578bf09"
+  },
+  {
+    "path": "platforms/cuda.py",
+    "original_exists": true,
+    "upstream_plugin_sha256": "da7afc2dd8cc4dd54207f623ea5a95451cd0e6aa360eafa3b583f24467791f76"
+  },
+  {
+    "path": "platforms/interface.py",
+    "original_exists": true,
+    "upstream_plugin_sha256": "c68a8f7d0043b5a10ab1bcb6da7a7e3ee009ed57c0d723ab72d820735dae9940"
+  },
+  {
+    "path": "worker/multi_step_model_runner.py",
+    "original_exists": true,
+    "upstream_plugin_sha256": "71c646dbf0a061d8171b6b72cc9009ff21575fec135af7a4c8ed98f4023b9c9a"
+  }
+]

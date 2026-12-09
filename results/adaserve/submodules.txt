@@ -1,0 +1,10 @@
+ be6bf5bb26f1f1b3edf094d903544600c574ee09 deps/flashinfer (be6bf5b)
+-2fe3bd994b3189899d93f1d5a881e725e046fdc2 deps/googletest
+ 4f8fba14066156b73f1189a2b8bd568bde5284c5 deps/json (4f8fba1)
+ 0d32b35542bc0e9aba5950e485b8fc3413ae664b deps/legion (0d32b35)
+-2ea4ee94bfb04c886c79ccae60ac9961000fdee2 deps/nccl
+ c28fcf74d207fc667c4ed3dbae4c251ea551c8c1 deps/optional (c28fcf7)
+-8de7772cc72daca8e947b79b83fea46214931604 deps/pybind11
+ b79f15d2f229849bc02425b2e4ffd7bd3db89d4c deps/raft (b79f15d)
+ 4f42c9fa74946d70af86671a3804b6f2433e5dac deps/tokenizers-cpp (4f42c9f)
+ 23cb94f027d4ef33bf48133acc2695c7e5c6f1e7 deps/variant (heads/master)

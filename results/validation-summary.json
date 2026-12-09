@@ -1,0 +1,55 @@
+{
+  "scope": "Each project: three real samples through its core pipeline; not full paper reproduction",
+  "root_audited_at_utc": "2026-12-08T06:50:49.646495+00:00",
+  "pat": {
+    "status": "passed",
+    "samples": 3,
+    "model": "Qwen3-0.6B",
+    "process_seconds": 52.05981492996216,
+    "initialize_seconds": 16.276749849319458,
+    "generation_seconds": 29.862098217010498,
+    "cuda_kernel_calls": 1148,
+    "shared_prefix_blocks": 9
+  },
+  "romeo": {
+    "status": "passed",
+    "samples": 3,
+    "model": "Qwen3-0.6B",
+    "load_and_convert_seconds": 1.4532638490200043,
+    "sample_forward_seconds": [
+      655.5403437018394,
+      0.1879788488149643,
+      0.18582825362682343
+    ],
+    "first_forward_includes_cold_jit": true,
+    "cuda_gemm_calls": 2352,
+    "aggregate_perplexity": 35.81247384032831
+  },
+  "adaserve": {
+    "status": "passed",
+    "samples": 3,
+    "target_model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "draft_model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "process_seconds": 17.899430140852928,
+    "event_counts": {
+      "select_tree": 111,
+      "allocate_goodput": 111,
+      "target_verify": 111,
+      "draft_speculate": 221,
+      "allocate_slo": 199,
+      "slo_selected": 199,
+      "verified_tokens": 199,
+      "request_complete": 3
+    },
+    "output_tokens": [
+      81,
+      166,
+      256
+    ],
+    "limits": [
+      "Third response terminates at the configured 256-token limit and contains technical inaccuracies; functional pipeline validation, not answer-quality validation.",
+      "Single GPU TP=1; not multi-GPU scaling or paper performance reproduction."
+    ]
+  },
+  "status": "all_three_passed"
+}

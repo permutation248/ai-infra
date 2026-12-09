@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "checked_at": "2026-12-08T06:37:55.990347+00:00",
+  "correctness": {
+    "reference": "vLLM FlashAttention",
+    "max_abs_error": 1.52587890625e-05,
+    "tolerance": 0.01,
+    "reference_comparison_skipped": false,
+    "exit_code": 0
+  },
+  "pipeline_exit_code": 0,
+  "samples": 3,
+  "completion_tokens": [
+    12,
+    19,
+    31
+  ],
+  "PAT_kernel_calls": 1148,
+  "shared_prefix_blocks": 9,
+  "model_weights_loaded": true,
+  "performance_benchmark": false
+}

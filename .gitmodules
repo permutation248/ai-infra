@@ -1,0 +1,9 @@
+[submodule "repos/PAT"]
+	path = repos/PAT
+	url = https://github.com/flashserve/PAT.git
+[submodule "repos/RoMeo"]
+	path = repos/RoMeo
+	url = https://github.com/thu-pacman/RoMeo.git
+[submodule "repos/AdaServe-Artifact-Evaluation"]
+	path = repos/AdaServe-Artifact-Evaluation
+	url = https://github.com/zikun-li/AdaServe-Artifact-Evaluation.git

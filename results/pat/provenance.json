@@ -1,0 +1,16 @@
+{
+  "PAT_commit": "8cb067f0a31dabe800958f657093f17ac5d7366d",
+  "PAT_repository": "https://github.com/flashserve/PAT",
+  "CUTLASS_tag": "v3.9.2",
+  "CUTLASS_commit": "ad7b2f5e84fcfa124cb02b91d5bd26d238c0459e",
+  "CUDA_toolkit": "12.4.99",
+  "python": "3.12.3",
+  "torch": "2.7.0+cu126",
+  "vllm": "0.9.0+cu126",
+  "numpy": "1.26.4",
+  "transformers": "4.53.0",
+  "source_algorithm_modified": false,
+  "vllm_integration": "7 upstream Python plugin files overlaid on exact v0.9.0 cu126 official binary wheel",
+  "vllm_wheel_sha256": "55fb185b3ef602661d17f9a1ff7759b2313afb6b3d26f5117927dc201dab0ffc",
+  "kernel_wheel_sha256": "dbb05b49cf34b301af676113af73ab728b2bc92ef7279d83bed70bdf61297344"
+}
